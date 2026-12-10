@@ -296,6 +296,7 @@ def zobrazit_otazku(student, poradi, celkem, otazka):
     return odpovedi, spravne_pismeno
 
 
+
 # ============================================================
 # TEST A VYHODNOCENÍ
 # ============================================================
