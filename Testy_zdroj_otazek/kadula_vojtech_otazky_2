@@ -55,3 +55,129 @@ Otázka: xProč je lepší v open() vždy uvádět encoding="utf-8" při práci 
 0; Protože bez encoding="utf-8" nejde otevřít žádný soubor typu .txt.
 0; Aby se soubor automaticky zašifroval.
 0; Protože UTF-8 zrychluje čtení velkých souborů na dvojnásobek.
+
+
+Otázka: xCo udělá příkaz continue uvnitř smyčky for nebo while?
+1; Přeskočí zbytek aktuální iterace a pokračuje další opakováním smyčky.
+0; Okamžitě ukončí celou smyčku.
+0; Restartuje program od prvního řádku.
+0; Pozastaví běh smyčky, dokud uživatel nestiskne Enter.
+
+
+Otázka: xCo vrátí výraz len([10, 20, 30, 40])?
+1; Celé číslo 4, protože v seznamu jsou čtyři prvky.
+0; Celé číslo 40, protože to je poslední prvek seznamu.
+0; Součet všech prvků, tedy 100.
+0; Seznam [0, 1, 2, 3].
+
+
+Otázka: xJaký je výsledek výrazu 10 // 3 v Pythonu?
+1; Celé číslo 3 (celočíselné dělení zaokrouhlené dolů).
+0; Desetinné číslo 3.3333333333333335.
+0; Zbytek po dělení, tedy 1.
+0; Chyba SyntaxError.
+
+
+Otázka: xCo vrátí výraz 10 % 3 v Pythonu?
+1; Zbytek po celočíselném dělení, tedy 1.
+0; Výsledek dělení, tedy 3.
+0; Desetinné číslo 0.3.
+0; Logickou hodnotu True.
+
+
+Otázka: xCo se stane při pokusu o přístup k prvku seznam[5] u seznamu se 3 prvky?
+1; Vyhodí se výjimka IndexError, protože index je mimo rozsah seznamu.
+0; Vrátí se hodnota None.
+0; Seznam se automaticky rozšíří na 6 prvků.
+0; Vrátí se poslední prvek seznamu.
+
+
+Otázka: xJak přidáš prvek "admin" na konec existujícího seznamu role?
+1; Pomocí metody role.append("admin").
+0; Pomocí funkce append(role, "admin").
+0; Pomocí operátoru role + "admin".
+0; Pomocí metody role.push("admin").
+
+
+Otázka: xCo vrátí výraz "  ahoj  ".strip()?
+1; Řetězec "ahoj" bez úvodních a koncových bílých znaků.
+0; Řetězec "ahoj" se smazanými všemi mezerami i uvnitř textu.
+0; Seznam ["ahoj"].
+0; Logickou hodnotu True.
+
+
+Otázka: xJaký je rozdíl mezi metodami .append() a .extend() u seznamu v Pythonu?
+1; .append() přidá předaný objekt jako jeden prvek, zatímco .extend() přidá jednotlivé prvky z iterovatelného objektu.
+0; .append() přidává prvky na začátek a .extend() na konec.
+0; .extend() změní seznam na n-tici (tuple), zatímco .append() zachová seznam.
+0; Žádný rozdíl, jde o synonyma.
+
+
+Otázka: xCo se stane, když se pokusíš číst klíč "vek" ze slovníku data = {"jmeno": "Eva"} přes data["vek"]?
+1; Vyhodí se výjimka KeyError, protože klíč "vek" ve slovníku neexistuje.
+0; Vrátí se hodnota None bez chyby.
+0; Klíč "vek" se automaticky vytvoří s hodnotou 0.
+0; Vrátí se prázdný řetězec "".
+
+
+Otázka: xJak bezpečně získat hodnotu pro klíč "vek" ze slovníku data tak, aby se při chybějícím klíči vrátilo None?
+1; Pomocí výrazu data.get("vek").
+0; Pomocí výrazu data.find("vek").
+0; Pomocí výrazu data["vek" or None].
+0; Pomocí funkce get_key(data, "vek").
+
+
+Otázka: xCo vrátí výraz bool("") v Pythonu?
+1; Logickou hodnotu False, protože prázdný řetězec je vyhodnocen jako nepravdivý (falsy).
+0; Logickou hodnotu True.
+0; Hodnotu None.
+0; Výjimku ValueError.
+
+
+Otázka: xCo vrátí výraz bool("False") v Pythonu?
+1; Logickou hodnotu True, protože jde o neprázdný řetězec.
+0; Logickou hodnotu False.
+0; Číslo 0.
+0; Výjimku TypeError.
+
+
+Otázka: xCo dělá blok try ... except ValueError: v Pythonu?
+1; Zachytí výjimku ValueError vzniklou v bloku try a umožní program bezpečně ošetřit chybu místo pádu.
+0; Zabrání vzniku jakýchkoli chyb v celém programu.
+0; Opakuje kód v bloku try, dokud neproběhne bez chyby.
+0; Vypíše chybovou hlášku a okamžitě ukončí proces s kódem 1.
+
+
+Otázka: xK čemu slouží blok finally v konstrukci try ... except ... finally:?
+1; Kód v bloku finally se provede vždy, ať už výjimka nastala, nebo ne.
+0; Spustí se pouze tehdy, když nenastane žádná výjimka.
+0; Spustí se pouze tehdy, když program skončí chybou SyntaxError.
+0; Slouží k přepsání zachycené výjimky na jinou.
+
+
+Otázka: xJaký datový typ má výsledek výrazu 5 / 2 v Pythonu 3?
+1; float (desetinné číslo 2.5).
+0; int (celé číslo 2).
+0; str (řetězec "2.5").
+0; Decimal.
+
+
+Otázka: xJaký datový typ má výsledek výrazu (42,) v Pythonu?
+1; tuple (jednoprvková n-tice).
+0; int (celé číslo 42).
+0; list (seznam [42]).
+0; set (množina {42}).
+
+
+Otázka: xProč je n-tice (tuple) v Pythonu vhodná pro data, která se nemají měnit?
+1; Protože n-tice je neměnná (immutable), takže její prvky nelze omylem přepsat, smazat ani přidat.
+0; Protože n-tice dokáže automaticky řadit prvky podle abecedy.
+0; Protože prvky v n-tici jsou vždy uloženy pod textovými klíči.
+0; Protože n-tice nepodporuje indexování.
+
+
+Otázka: xCo udělá výraz text.replace("a", "e") u řetězce text = "data"?
+1; Vrátí nový řetězec "dete" a původní proměnná text zůstane nezměněna.
+0; Upraví proměnnou text na místě na "dete" a vrátí None.
+0; Nahradí pouze první výskyt písmene "a".
+0; Vymaže všechna písmena "a" z řetězce.

@@ -48,3 +48,129 @@ Otázka: xCo dělá příkaz continue uvnitř cyklu for nebo while?
 0; Okamžitě ukončí celý cyklus i celý program.
 0; Vrátí hodnotu None z funkce.
 0; Znovu spustí cyklus od úplného začátku s vynulovanými proměnnými.
+
+
+Otázka: xCo vrátí výraz "ahoj" * 3 v Pythonu?
+1; Řetězec "ahojahojahoj".
+0; Výjimku TypeError, protože řetězec nelze násobit číslem.
+0; Seznam ["ahoj", "ahoj", "ahoj"].
+0; Řetězec "ahoj3".
+
+
+Otázka: xCo znamená výjimka ZeroDivisionError?
+1; Došlo k pokusu dělit číslo nulou (například x / 0 nebo x % 0).
+0; Proměnná má hodnotu 0 místo řetězce.
+0; V souboru chybí řádky.
+0; Seznam je prázdný.
+
+
+Otázka: xJaký je rozdíl mezi klíčovými slovy is a == při porovnávání v Pythonu?
+1; is ověřuje identitu objektů (zda odkazují na stejný objekt v paměti), zatímco == ověřuje rovnost hodnot.
+0; == ověřuje identitu v paměti a is ověřuje rovnost hodnot.
+0; is funguje pouze pro čísla a == pouze pro seznamy.
+0; Oba operátory vždy vracejí opačnou hodnotu.
+
+
+Otázka: xJak se v Pythonu správně porovnává hodnota s None?
+1; Pomocí výrazu x is None (nebo x is not None).
+0; Pomocí výrazu x == None jako jediného možného zápisu, is nefunguje.
+0; Pomocí funkce is_none(x).
+0; Pomocí operátoru x === None.
+
+
+Otázka: xCo vrátí výraz range(2, 6) převedený na seznam list(range(2, 6))?
+1; Seznam [2, 3, 4, 5] (horní mez 6 je vyloučena).
+0; Seznam [2, 3, 4, 5, 6].
+0; Seznam [0, 1, 2, 3, 4, 5].
+0; Seznam [2, 4, 6].
+
+
+Otázka: xCo vrátí výraz seznam[-1] pro neprázdný seznam?
+1; Poslední prvek seznamu.
+0; První prvek seznamu.
+0; Výjimku IndexError.
+0; Počet prvků v seznamu.
+
+
+Otázka: xCo udělá zápis seznam[1:3] (tzv. slicing) u seznamu prvku?
+1; Vrátí nový podseznam s prvky na indexech 1 a 2 (index 3 už není zahrnut).
+0; Vrátí pouze jeden prvek na indexu 1.
+0; Smaže prvky na indexech 1 až 3 z původního seznamu.
+0; Vrátí seznam v obráceném pořadí.
+
+
+Otázka: xJaký je hlavní účel klíčového slova return uvnitř funkce?
+1; Ukončí provádění funkce a vrátí zadanou hodnotu na místo volání funkce.
+0; Vypíše hodnotu do konzole a pokračuje dál ve funkci.
+0; Uloží proměnnou do globálního rozsahu (global).
+0; Opakuje volání funkce, dokud nevrátí True.
+
+
+Otázka: xCo vrátí funkce, která nemá žádný příkaz return (nebo má prázdné return)?
+1; Hodnotu None.
+0; Číslo 0.
+0; Prázdný řetězec "".
+0; Logickou hodnotu False.
+
+
+Otázka: xCo znamená výjimka ModuleNotFoundError?
+1; Python nenašel importovaný modul (například není nainstalovaný nebo má překlep v názvu).
+0; V modulu je syntaktická chyba na prvním řádku.
+0; Funkce uvnitř modulu vrátila chybný výsledek.
+0; Soubor nemá příponu .py.
+
+
+Otázka: xK čemu slouží konstrukce with open("data.txt", "r", encoding="utf-8") as f:?
+1; Otevře soubor a po opuštění bloku with ho automaticky uzavře, i když nastane výjimka.
+0; Smaže soubor data.txt po jeho přečtení.
+0; Převede celý soubor na seznam řádků a zavře Python.
+0; Umožní zapisovat do souboru bez zadání režimu "w" nebo "a".
+
+
+Otázka: xJaký je rozdíl mezi otevřením souboru v režimu "w" a "a"?
+1; Režim "w" soubor přepíše od začátku (nebo vytvoří nový), zatímco režim "a" připisuje data na konec existujícího souboru.
+0; Režim "w" slouží jen ke čtení a "a" jen k zápisu.
+0; Režim "a" smaže obsah souboru před zápisem a "w" ho zachová.
+0; Oba režimy automaticky přidávají na konec každého řádku čárku.
+
+
+Otázka: xCo vrátí výraz "admin" in ["user", "admin", "guest"]?
+1; Logickou hodnotu True, protože prvek "admin" se v seznamu nachází.
+0; Index prvku, tedy číslo 1.
+0; Seznam ["admin"].
+0; Logickou hodnotu False.
+
+
+Otázka: xCo dělá množina (set) v Pythonu, například {1, 2, 2, 3}?
+1; Uchovává neuspořádanou kolekci unikátních prvků (duplicity se automaticky odstraní).
+0; Uchovává prvky v přesném pořadí vložení a dovoluje duplicity.
+0; Páruje klíče a hodnoty podobně jako slovník.
+0; Nedovoluje ukládat čísla.
+
+
+Otázka: xCo udělá metoda seznam.pop() bez argumentu?
+1; Odstraní a vrátí poslední prvek ze seznamu.
+0; Smaže celý seznam a vrátí None.
+0; Odstraní první prvek ze seznamu.
+0; Přidá na konec seznamu hodnotu None.
+
+
+Otázka: xCo dělá metoda seznam.sort() na seznamu čísel?
+1; Seřadí prvky seznamu vzestupně přímo na místě (in-place) a vrátí None.
+0; Vrátí nový seřazený seznam a původní seznam nechá beze změny.
+0; Seřadí prvky sestupně a vrátí počet prohozených prvků.
+0; Odstraní duplicitní hodnoty ze seznamu.
+
+
+Otázka: xCo se stane při spuštění kódu int("12.5") v Pythonu?
+1; Vyhodí se výjimka ValueError, protože řetězec "12.5" nelze přímo převést na celé číslo.
+0; Vrátí celé číslo 12.
+0; Vrátí celé číslo 13 (zaokrouhleno nahoru).
+0; Vrátí desetinné číslo 12.5.
+
+
+Otázka: xCo udělá logický operátor not před výrazem (vysledek == True)?
+1; Obrátí logickou hodnotu výrazu (z True udělá False a z False udělá True).
+0; Vyhodnotí výraz jako None.
+0; Zastaví vykonávání podmínky a přeskočí celý blok if.
+0; Převede podmínku na bitový posun.

@@ -21,7 +21,7 @@ BASE_DIR = Path(__file__).resolve().parent
 QUESTION_DIR = BASE_DIR / "Testy_zdroj_otazek"
 RESULT_DIR = BASE_DIR / "Vysledky_testu"
 
-MIN_POCET_OTAZEK = 14
+MIN_POCET_OTAZEK = 15
 PISMENA_ODPOVEDI = ("A", "B", "C", "D")
 
 # Hranice známek: od kolika procent se uděluje daná známka.
